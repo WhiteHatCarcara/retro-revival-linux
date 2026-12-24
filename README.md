@@ -62,7 +62,7 @@ original gravado na memória interna.
 testes das portas USB e a limpeza/troca da pasta térmica foram
 registrados no log do projeto.
 
-![Especificação das portas da RetroBox](assets/s-l500.jpg)
+![Especificação das portas da RetroBox](https://i.imgur.com/f58Rg4l.jpg)
 
 ---
 
@@ -114,7 +114,7 @@ registrados no log do projeto.
 4. Inicie a gravação e aguarde a verificação ser concluída com
    segurança.
 
-![Gravação da imagem Armbian no Rufus](assets/Rufus.png)
+![Gravação da imagem Armbian no Rufus](https://i.imgur.com/LRtyQIU.jpg)
 
 ### 3. Inicialização Externa na RetroBox
 
